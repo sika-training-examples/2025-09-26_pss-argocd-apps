@@ -10,3 +10,9 @@ helm upgrade --install \
 	--namespace argocd \
 	--wait
 ```
+
+## First Apply of ArgoCD App of Apps
+
+```bash
+kubectl apply -f clusters/pss
+```
